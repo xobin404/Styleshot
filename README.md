@@ -9,8 +9,6 @@
 <a target="_blank" href="https://huggingface.co/spaces/nowsyn/StyleShot">
   <img src="https://huggingface.co/datasets/huggingface/badges/raw/main/open-in-hf-spaces-sm.svg" alt="Online Demo in HF"/>
 </a>
-
-_**[Junyao Gao](https://jeoyal.github.io/home/), Yanchen Liu, [Yanan Sun](https://scholar.google.com/citations?hl=zh-CN&user=6TA1oPkAAAAJ)<sup>&Dagger;</sup>, Yinhao Tang, [Yanhong Zeng](https://zengyh1900.github.io/), [Kai Chen*](https://chenkai.site/), [Cairong Zhao*](https://vill-lab.github.io/)**_
 <br><br>
 (* corresponding authors, <sup>&Dagger;</sup> project leader)
 

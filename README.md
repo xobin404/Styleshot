@@ -10,10 +10,6 @@
   <img src="https://huggingface.co/datasets/huggingface/badges/raw/main/open-in-hf-spaces-sm.svg" alt="Online Demo in HF"/>
 </a>
 <br><br>
-(* corresponding authors, <sup>&Dagger;</sup> project leader)
-
-From Tongji University and Shanghai AI lab.
-
 </div>
 
 ## Abstract
@@ -26,7 +22,7 @@ We highlight that, our approach, named StyleShot, is simple yet effective in mim
 ![arch](assets/teasers.png)
 
 ## News
-- [2024/8/29] 🔥 Thanks to @neverbiasu's contribution. StyleShot is now available on [ComfyUI](https://github.com/neverbiasu/ComfyUI-StyleShot).
+- [2024/8/29] 🔥StyleShot is now available on [ComfyUI](https://github.com/neverbiasu/ComfyUI-StyleShot).
 - [2024/7/5] 🔥 We release [online demo](https://huggingface.co/spaces/nowsyn/StyleShot) in HuggingFace.
 - [2024/7/3] 🔥 We release [StyleShot_lineart](https://huggingface.co/Gaojunyao/StyleShot_lineart), a version taking the lineart of content image as control.
 - [2024/7/2] 🔥 We release the [paper](https://arxiv.org/abs/2407.01414).
@@ -139,18 +135,6 @@ To address the lack of a benchmark in reference-based stylized generation, we es
 ## Disclaimer
 
 This project strives to positively impact the domain of AI-driven image generation. Users are granted the freedom to create images using this tool, but they are expected to comply with local laws and utilize it in a responsible manner. **The developers do not assume any responsibility for potential misuse by users.**
-
-
-## Citation
-If you find StyleShot useful for your research and applications, please cite using this BibTeX:
-```bibtex
-@article{gao2024styleshot,
-  title={Styleshot: A snapshot on any style},
-  author={Gao, Junyao and Liu, Yanchen and Sun, Yanan and Tang, Yinhao and Zeng, Yanhong and Chen, Kai and Zhao, Cairong},
-  journal={arXiv preprint arXiv:2407.01414},
-  year={2024}
-}
-```
 
 ## Acknowledgements
 The code is built upon <a href='https://github.com/tencent-ailab/IP-Adapter'>IP-Adapter</a>.
